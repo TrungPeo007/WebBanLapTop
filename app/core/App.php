@@ -126,6 +126,7 @@ class App
     public function handleRouteMiddleware($routeKey, $dbShare)
     {
         global $config;
+        $routeKey = $routeKey ?? '';
         $routeKey = trim($routeKey);
         if (!empty($config['app']['routeMiddleware'])) {
             $routeMiddlewareArr = $config['app']['routeMiddleware'];

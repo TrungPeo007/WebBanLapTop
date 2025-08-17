@@ -1,6 +1,7 @@
 <?php
 $config['cloudinary'] = [
-    'cloud_name' => 'dfgkkkcoc',
-    'api_key' => '571712117181734',
-    'api_secret' => '_UFgTOr8fEtfFn0ErqLMUEmUM8o',
+    'cloud_name' => 'duvubfraa',
+    'api_key' => '533881532483983',
+    'api_secret' => 'c4Ku7jWGSS5Q-jnW8BNcz_VgZf0',
 ];
+

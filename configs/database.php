@@ -3,5 +3,6 @@ $config['database'] = [
     'host' => 'localhost',
     'user' => 'root',
     'password' => '',
-    'db' => 'ecommerce_php',
+	'port'    =>3306,
+    'db' => 'webbanlaptop',
 ];

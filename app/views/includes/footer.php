@@ -148,7 +148,7 @@
                  <div class="col-xl-4 col-lg-12">
                      <div class="copyright-left d-flex flex-wrap justify-content-center">
                          <ul class="quick-link">
-                             <li>© 2023. Bản quyền thuộc về <a target="_blank" href="#">Vungtan2004</a>.</li>
+                             <li>© 2023. Bản quyền thuộc về <a target="_blank" href="#">Admin</a>.</li>
                          </ul>
                      </div>
                  </div>
